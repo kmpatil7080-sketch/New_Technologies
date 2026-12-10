@@ -1,7 +1,15 @@
 def chatbot_response(message):
-    return f"You said : {message}"
+    if not message.strip():
+        return "Please enter a message."
 
-user_message= "Hello AI"
+    message = message.strip()
+
+    if message.lower() == "hello":
+        return "Hello! Welcome to my chatbot."
+
+    return f"You said: {message}"
+
+
+user_message = input("You: ")
 response = chatbot_response(user_message)
-
-print(response)
+print("AI:", response)
