@@ -1,0 +1,18 @@
+# Add rules to .gitignore
+cat > .gitignore << 'EOF'
+# Ignore Python cache folders
+__pycache__/
+
+# Ignore compiled Python files
+*.pyc
+
+# Ignore secret environment files
+.env
+
+# Ignore virtual environments
+venv/
+.venv/
+
+# Ignore temporary files
+*.tmp
+EOF
